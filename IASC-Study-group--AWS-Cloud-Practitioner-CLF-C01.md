@@ -4,9 +4,15 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 [ Video Course - Udemy](https://udemy.com/course/aws-certified-cloud-practitioner-new/learn/lecture/19891628#overview)
 
 [Discussion Forum](https://github.com/ibm-iacs/AWS-Cloud-Practitioner-CLF-C01-/issues/1)
+## High-Level Steps
+|S.NO|Date    | Topic  |
+|--| -------- | -------------- |
+| 1 | 15 June 2022 | [Section 1 2 3](#Section-1-2-3) |
+| 2 | 16 June 2022 | [Section 4](#Section-4) |
 
-DAY 1 : 15 June 2022 Schedule
-
+## Section 1 2 3
 ![image](https://user-images.githubusercontent.com/13232792/173761565-aaa74f53-eeeb-4ebb-b1df-58585420780f.png)
 
+## Section 4
+![image](https://user-images.githubusercontent.com/13232792/173997206-db29c30f-a4a4-49f5-aa43-ea5a715a7a96.png)
 
