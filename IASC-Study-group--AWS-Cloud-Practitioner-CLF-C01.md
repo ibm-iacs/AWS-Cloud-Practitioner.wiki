@@ -10,7 +10,7 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 | 1 | 15 June 2022 | [Section 1 2 3](#Section-1-2-3) |
 | 2 | 16 June 2022 | [Section 4](#Section-4) |
 | 3 | 17 June 2022 | [Section 5](#Section-5) |
-
+| 3 | 20 June 2022 | [Section 6](#Section-6) |
 ## Section 1 2 3
 ![image](https://user-images.githubusercontent.com/13232792/173761565-aaa74f53-eeeb-4ebb-b1df-58585420780f.png)
 
@@ -20,4 +20,6 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 ## Section 5
 ![image](https://user-images.githubusercontent.com/13232792/174052075-d93fd343-e193-42fe-add7-da6bd7861ad4.png)
 
+## Section 6
+![image](https://user-images.githubusercontent.com/13232792/174525144-e90422e9-2c9e-4d8b-9e65-0487957ece56.png)
 
