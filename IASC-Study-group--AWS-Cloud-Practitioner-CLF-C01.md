@@ -3,6 +3,11 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 [ Video Course - IBM Internal](https://ibm-learning.udemy.com/course/aws-certified-cloud-practitioner-new/learn/lecture/19891628#overview)<br>
 [ Video Course - Udemy](https://udemy.com/course/aws-certified-cloud-practitioner-new/learn/lecture/19891628#overview)
 
+### **CCP Question bank**
+[AWS Certified Cloud Practitioner Exam – Free Exam Q&As, Page 1 | ExamTopics](https://www.examtopics.com/exams/amazon/aws-certified-cloud-practitioner/view/)
+
+[Practice set - Udemy](https://ibm-learning.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/learn/quiz/4915789#overview)
+
 [Discussion Forum](https://github.com/ibm-iacs/AWS-Cloud-Practitioner-CLF-C01-/issues/1)
 ## Agenda for the day
 |S.NO|Date    | Topic  |
