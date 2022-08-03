@@ -9,6 +9,12 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 [Practice set - Udemy](https://ibm-learning.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/learn/quiz/4915789#overview)
 
 [Discussion Forum](https://github.com/ibm-iacs/AWS-Cloud-Practitioner-CLF-C01-/issues/1)
+
+
+**Here is the link to request exam vouchers**                                                                  
+https://w3.ibm.com/w3publisher/gbs-cloud-certification-guidance/geo-specific/apac
+
+
 ## Agenda for the day
 |S.NO|Date    | Topic  |
 |--| -------- | -------------- |
