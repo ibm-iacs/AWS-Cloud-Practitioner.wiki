@@ -6,6 +6,8 @@ Welcome to the AWS-Cloud-Practitioner-CLF-C01- wiki!
 ### **CCP Question bank**
 [AWS Certified Cloud Practitioner Exam – Free Exam Q&As, Page 1 | ExamTopics](https://www.examtopics.com/exams/amazon/aws-certified-cloud-practitioner/view/)
 
+[AWS Certificate questions bank](https://www.certlibrary.com/exam/AWS%20Certified%20Cloud%20Practitioner)
+
 [Practice set - Udemy](https://ibm-learning.udemy.com/course/practice-exams-aws-certified-cloud-practitioner/learn/quiz/4915789#overview)
 
 [Discussion Forum](https://github.com/ibm-iacs/AWS-Cloud-Practitioner-CLF-C01-/issues/1)
